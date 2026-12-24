@@ -1,27 +1,463 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="TheTechBoy — AI/ML Engineer and Generative AI Developer, IIT Madras. Computer vision, LLMs and data-driven engineering.">
-<meta name="theme-color" content="#0a0a0a"><title>Home | TheTechBoy</title>
-<link rel="icon" href="assets/thetechboy-logo.webp" type="image/webp"><link rel="stylesheet" href="styles.css">
-<script defer src="app.js"></script>
+
+    <!-- Basic Meta Tags -->
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description"
+        content="TheTechBoy — AI/ML Engineer and Generative AI Developer, IIT Madras. Computer vision, LLMs and data-driven engineering.">
+
+    <meta name="theme-color" content="#0a0a0a">
+
+    <!-- Page Title -->
+    <title>Home | TheTechBoy</title>
+
+    <!-- Website Favicon -->
+    <link rel="icon" href="assets/thetechboy-logo.webp" type="image/webp">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Main JavaScript -->
+    <script defer src="app.js"></script>
+
 </head>
+
+
 <body data-page="home">
-<a class="skip" href="#main">Skip to content</a>
-<header class="header"><nav class="nav wrap" aria-label="Main navigation"><a href="index.html" class="brand" aria-label="TheTechBoy home"><span class="brand-logo" aria-hidden="true"></span><span>TheTech<span class="accent">Boy</span></span></a><button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">Menu <span class="hamburger"></span></button><div class="nav-links"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="skills.html">Skills</a><a href="education.html">Education</a><a href="contact.html">Contact</a></div><a class="nav-resume" href="assets/Abhishek_Kumar_Resume.pdf" download>Resume <span aria-hidden="true">↓</span></a></nav></header>
-<main id="main" class="home-page">
-<section id="home" class="hero wrap">
-<div class="hero-copy"><div class="eyebrow"><span class="status"></span> IIT MADRAS · AI / ML</div><h1 class="brand-title" aria-label="TheTechBoy">TheTech<span>Boy</span></h1><p class="hero-role">AI/ML Engineer <span class="muted">|</span> Generative AI Developer</p><p class="intro">Building intelligent systems, from data to deployment. I work across computer vision, large language models and data analytics to solve real-world problems.</p><div class="actions"><a class="button primary" href="projects.html">Explore my work</a><a class="button secondary" href="assets/Abhishek_Kumar_Resume.pdf" download>Download resume</a></div><div class="socials"><a href="https://github.com/Abhishek-1124" target="_blank" rel="noopener">GitHub</a><span></span><a href="https://www.linkedin.com/in/abhishek-kumar-818882338/" target="_blank" rel="noopener">LinkedIn</a><span></span><a href="mailto:abhisheknsdiitm112024@gmail.com">Email</a></div></div>
-<div class="hero-visual"><div class="cube-stage" id="cube-stage" aria-label="Interactive 3D navigation cube"><div class="space-grid"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="core-glow"></div><div class="cube" id="cube">
-<button class="face front" data-target="about" aria-label="About me: open section"><span class="face-icon face-logo" aria-hidden="true"></span><span>About me</span><small>Background</small></button>
-<button class="face back" data-target="education" aria-label="Education: open section"><span class="face-icon">∑</span><span>Education</span><small>IIT Madras</small></button>
-<button class="face right" data-target="projects" aria-label="Projects: open section"><span class="face-icon">⌘</span><span>Projects</span><small>Builds &amp; demos</small></button>
-<button class="face left" data-target="skills" aria-label="Skills: open section"><span class="face-icon">&lt;/&gt;</span><span>Skills</span><small>Technology</small></button>
-<button class="face top" data-target="experience" aria-label="Experience: open section"><span class="face-icon">✦</span><span>Experience</span><small>Internships</small></button>
-<button class="face bottom" data-target="contact" aria-label="Contact: open section"><span class="face-icon">@</span><span>Contact</span><small>Let's connect</small></button>
-</div><span class="particle p1"></span><span class="particle p2"></span><span class="particle p3"></span><div class="cube-shadow"></div></div>
-<div class="cube-dock"><span class="cube-hint">Drag to rotate · Click a face to open its page</span><div class="cube-controls"><button id="cube-prev" aria-label="Show previous cube face">‹</button><button id="cube-play" aria-pressed="true" aria-label="Pause cube rotation">Pause</button><button id="cube-next" aria-label="Show next cube face">›</button></div></div><div class="face-tabs" aria-label="Open a portfolio page"><button data-face="about">About</button><button data-face="projects">Projects</button><button data-face="experience">Experience</button><button data-face="skills">Skills</button><button data-face="education">Education</button><button data-face="contact">Contact</button></div>
-</div></section>
-</main><footer class="footer wrap"><span>© 2026 TheTechBoy</span><a href="index.html">Home</a></footer>
-</body></html>
+
+    <!-- Accessibility -->
+    <a class="skip" href="#main">
+        Skip to content
+    </a>
+
+
+    <!-- ========================================
+         HEADER AND NAVIGATION
+    ========================================= -->
+
+    <header class="header">
+
+        <nav class="nav wrap" aria-label="Main navigation">
+
+            <!-- Website Logo and Brand -->
+
+            <a href="index.html" class="brand" aria-label="TheTechBoy home">
+
+                <span class="brand-logo" aria-hidden="true"></span>
+
+                <span>TheTech<span class="accent">Boy</span></span>
+
+            </a>
+
+
+            <!-- Mobile Navigation Button -->
+
+            <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+                Menu
+                <span class="hamburger"></span>
+            </button>
+
+
+            <!-- Navigation Links -->
+
+            <div class="nav-links">
+
+                <a href="index.html" aria-current="page">
+                    Home
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="projects.html">
+                    Projects
+                </a>
+
+                <a href="experience.html">
+                    Experience
+                </a>
+
+                <a href="skills.html">
+                    Skills
+                </a>
+
+                <a href="education.html">
+                    Education
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </div>
+
+
+            <!-- Navigation Resume Button -->
+
+            <a class="nav-resume" href="assets/Abhishek_Kumar_Resume.pdf" download>
+                Resume
+                <span aria-hidden="true">↓</span>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ========================================
+         MAIN CONTENT
+    ========================================= -->
+
+    <main id="main" class="home-page">
+
+        <section id="home" class="hero wrap">
+
+
+            <!-- ========================================
+                 LEFT SIDE - PERSONAL INTRODUCTION
+            ========================================= -->
+
+            <div class="hero-copy">
+
+
+                <!-- IIT Madras Label -->
+
+                <div class="eyebrow">
+
+                    <span class="status"></span>
+
+                    IIT MADRAS · AI / ML
+
+                </div>
+
+
+                <!-- Main Heading - Your Name -->
+
+                <h1 class="brand-title" aria-label="Abhishek Kumar">
+                    Abhishek
+                    <span>Kumar</span>
+                </h1>
+
+
+                <!-- Professional Title -->
+
+                <p class="hero-role">
+
+                    AI/ML Engineer
+
+                    <span class="muted">|</span>
+
+                    Generative AI Developer
+
+                </p>
+
+
+                <!-- Professional Introduction -->
+
+                <p class="intro">
+                    Building intelligent systems, from data to
+                    deployment. I work across computer vision,
+                    large language models and data analytics
+                    to solve real-world problems.
+                </p>
+
+
+                <!-- ========================================
+                     ACTION BUTTONS
+                ========================================= -->
+
+                <div class="actions">
+
+                    <!-- Explore Projects -->
+
+                    <a class="button primary" href="projects.html">
+                        Explore my work
+                    </a>
+
+
+                    <!-- Download Resume -->
+
+                    <a class="button secondary" href="assets/Abhishek_Kumar_Resume.pdf" download>
+                        Download resume
+                    </a>
+
+                </div>
+
+
+                <!-- ========================================
+                     SOCIAL MEDIA LINKS
+                ========================================= -->
+
+                <div class="socials">
+
+                    <!-- GitHub -->
+
+                    <a href="https://github.com/Abhishek-1124" target="_blank" rel="noopener">
+                        GitHub
+                    </a>
+
+                    <span></span>
+
+
+                    <!-- LinkedIn -->
+
+                    <a href="https://www.linkedin.com/in/abhishek-kumar-818882338/" target="_blank" rel="noopener">
+                        LinkedIn
+                    </a>
+
+                    <span></span>
+
+
+                    <!-- Email -->
+
+                    <a href="mailto:abhisheknsdiitm112024@gmail.com">
+                        Email
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ========================================
+                 RIGHT SIDE - INTERACTIVE 3D CUBE
+            ========================================= -->
+
+            <div class="hero-visual">
+
+                <div class="cube-stage" id="cube-stage" aria-label="Interactive 3D navigation cube">
+
+
+                    <!-- Background Grid -->
+
+                    <div class="space-grid"></div>
+
+
+                    <!-- Orbit Animations -->
+
+                    <div class="orbit orbit-one"></div>
+
+                    <div class="orbit orbit-two"></div>
+
+                    <div class="orbit orbit-three"></div>
+
+
+                    <!-- Cube Glow Effect -->
+
+                    <div class="core-glow"></div>
+
+
+                    <!-- ========================================
+                         3D NAVIGATION CUBE
+                    ========================================= -->
+
+                    <div class="cube" id="cube">
+
+
+                        <!-- Front Face - About Me -->
+
+                        <button class="face front" data-target="about" aria-label="About me: open section">
+
+                            <span class="face-icon face-logo" aria-hidden="true"></span>
+
+                            <span>About me</span>
+
+                            <small>Background</small>
+
+                        </button>
+
+
+                        <!-- Back Face - Education -->
+
+                        <button class="face back" data-target="education" aria-label="Education: open section">
+
+                            <span class="face-icon">∑</span>
+
+                            <span>Education</span>
+
+                            <small>IIT Madras</small>
+
+                        </button>
+
+
+                        <!-- Right Face - Projects -->
+
+                        <button class="face right" data-target="projects" aria-label="Projects: open section">
+
+                            <span class="face-icon">⌘</span>
+
+                            <span>Projects</span>
+
+                            <small>Builds &amp; demos</small>
+
+                        </button>
+
+
+                        <!-- Left Face - Skills -->
+
+                        <button class="face left" data-target="skills" aria-label="Skills: open section">
+
+                            <span class="face-icon">
+                                &lt;/&gt;
+                            </span>
+
+                            <span>Skills</span>
+
+                            <small>Technology</small>
+
+                        </button>
+
+
+                        <!-- Top Face - Experience -->
+
+                        <button class="face top" data-target="experience" aria-label="Experience: open section">
+
+                            <span class="face-icon">✦</span>
+
+                            <span>Experience</span>
+
+                            <small>Internships</small>
+
+                        </button>
+
+
+                        <!-- Bottom Face - Contact -->
+
+                        <button class="face bottom" data-target="contact" aria-label="Contact: open section">
+
+                            <span class="face-icon">@</span>
+
+                            <span>Contact</span>
+
+                            <small>Let's connect</small>
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- ========================================
+                         PARTICLE ANIMATIONS
+                    ========================================= -->
+
+                    <span class="particle p1"></span>
+
+                    <span class="particle p2"></span>
+
+                    <span class="particle p3"></span>
+
+
+                    <!-- Cube Shadow -->
+
+                    <div class="cube-shadow"></div>
+
+                </div>
+
+
+                <!-- ========================================
+                     CUBE CONTROLS
+                ========================================= -->
+
+                <div class="cube-dock">
+
+
+                    <!-- Cube Instructions -->
+
+                    <span class="cube-hint">
+                        Drag to rotate · Click a face to open its page
+                    </span>
+
+
+                    <!-- Rotation Controls -->
+
+                    <div class="cube-controls">
+
+
+                        <!-- Previous Face -->
+
+                        <button id="cube-prev" aria-label="Show previous cube face">
+                            ‹
+                        </button>
+
+
+                        <!-- Play and Pause -->
+
+                        <button id="cube-play" aria-pressed="true" aria-label="Pause cube rotation">
+                            Pause
+                        </button>
+
+
+                        <!-- Next Face -->
+
+                        <button id="cube-next" aria-label="Show next cube face">
+                            ›
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ========================================
+                     CUBE NAVIGATION TABS
+                ========================================= -->
+
+                <div class="face-tabs" aria-label="Open a portfolio page">
+
+                    <button data-face="about">
+                        About
+                    </button>
+
+                    <button data-face="projects">
+                        Projects
+                    </button>
+
+                    <button data-face="experience">
+                        Experience
+                    </button>
+
+                    <button data-face="skills">
+                        Skills
+                    </button>
+
+                    <button data-face="education">
+                        Education
+                    </button>
+
+                    <button data-face="contact">
+                        Contact
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
+
+    <footer class="footer wrap">
+
+        <span>© 2026 TheTechBoy</span>
+
+        <a href="index.html">
+            Home
+        </a>
+
+    </footer>
+
+
+</body>
+
+</html>
